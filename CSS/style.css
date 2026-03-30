@@ -1,0 +1,28 @@
+body{
+    background-color: pink;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+#pantalla{
+    width: 100vw;
+    height: 100vh;
+    cursor: crosshair;
+    
+}
+
+#contador{
+    background-color: white;
+    color: fuchsia;
+    text-align: center;
+    padding: 10px;
+    font-size: 20px;
+}
+
+#objetivo{
+    background-image: url('../img/Objetivo.png');
+    width: 100px;
+    height: 100px;
+    background-size: contain;
+    position: absolute;
+    transition: 0.1;
+}   
